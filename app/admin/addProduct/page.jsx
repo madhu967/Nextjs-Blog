@@ -12,7 +12,7 @@ const page = () => {
     description: "",
     category: "Startup",
     author: "Madhu Venkat",
-    author_Img: "/author_img.png",
+    author_Img: assets.profile_icon,
   });
 
   const onChangeHandler = (e) => {
@@ -40,7 +40,7 @@ const page = () => {
         description: "",
         category: "Startup",
         author: "Madhu Venkat",
-        author_Img: "../../../public/author_img.png",
+        author_Img: assets.profile_icon,
       });
       setImage(false);
     } else {
